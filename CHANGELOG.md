@@ -13,6 +13,10 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- Rhea 2 - The S750's proximity fuze never worked, its missiles had to hit the aircraft; they now detonate near it like the Defender 2's (#41) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
