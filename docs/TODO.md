@@ -18,8 +18,7 @@ remote frag grenade (ACE has placeable charges) and the unreachable smoke dispen
 
 ## Next up
 
-1. In-game verification: issue #3 (full checklist; the list below is the short version),
-   primary systems first.
+1. In-game verification: the list below, primary systems first.
 2. In-game check of the exact firing solutions (in-game verification above).
 3. Test the fire direction work of 2026-10-23 (in-game verification below): fire data, orders
    and shot reports, the MLRS on the datalink, fuze settings, the delay fuze,
@@ -30,8 +29,8 @@ remote frag grenade (ACE has placeable charges) and the unreachable smoke dispen
 
 ## In-game verification
 
-Partly tested in game (issue #3, ticks up to 2026-10-22 18:05). What is still open is below;
-full checklist with setup and expected behaviour: issue #3.
+Partly tested in game (ticks up to 2026-10-22 18:05). What is still open is below. Issue #3 was
+closed on 2026-11-18 with boxes still open; it stays the reference for setup and expected behaviour.
 
 Locality fixes:
 
