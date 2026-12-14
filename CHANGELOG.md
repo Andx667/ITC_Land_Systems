@@ -13,6 +13,10 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- Guidance - Laser and GPS guided 155/152 mm shells turned away from the target when it was on the other side of north from their heading (#42) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
