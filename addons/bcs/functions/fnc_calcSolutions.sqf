@@ -41,6 +41,7 @@ _batterySolution = [_batteryLimits, _batterySolution] call EFUNC(common,filterSo
 
 private _gunTargets = [];
 private _gunTargetLine = ((_batteryPos getDir _targetPos)/360*6400);
+private _middleGun = ((count _guns) - 1) / 2; //the linear and open sheafs are centred on the target
 switch (_sheafType) do { //0: Parralel, 1: Converged, 2: Linear, 3: Open, 4: Special
     case 0: { //Parralel
         {
@@ -54,10 +55,10 @@ switch (_sheafType) do { //0: Parralel, 1: Converged, 2: Linear, 3: Open, 4: Spe
         }forEach _guns;
     };
     case 2: { //linear
-        {_gunTargets pushBack ([_targetPos, _gunTargetLine, 0, (40 * (_forEachIndex - 1)), 0] call FUNC(adjustGrid));}forEach _guns;
+        {_gunTargets pushBack ([_targetPos, _gunTargetLine, 0, (40 * (_forEachIndex - _middleGun)), 0] call FUNC(adjustGrid));}forEach _guns;
     };
     case 3: { //Open
-        {_gunTargets pushBack ([_targetPos, _gunTargetLine, 0, (60 * (_forEachIndex - 1)), 0] call FUNC(adjustGrid));}forEach _guns;
+        {_gunTargets pushBack ([_targetPos, _gunTargetLine, 0, (60 * (_forEachIndex - _middleGun)), 0] call FUNC(adjustGrid));}forEach _guns;
     };
     case 4: { //Open
         _sheafDir = if (_sheafQuick == 1) then [{_sheafDir},{_gunTargetLine}];
