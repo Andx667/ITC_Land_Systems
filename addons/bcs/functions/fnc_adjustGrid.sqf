@@ -27,5 +27,5 @@ params [["_origin", [], [[]]], ["_ot", 0, [0]], ["_ad", 0, [0]], ["_lr", 0, [0]]
 private _otDeg = _ot / 6400 * 360; //ot dir in mils
 private _target = _origin getPos [_ad, _otDeg]; //apply add/drop
 _target = _target getPos [_lr, _otDeg + 90]; //apply left/right by simply adding the distance 90 degrees offset from the OT
-_target = _target vectorAdd [0,0,_ud]; //finally apply up/down
+_target set [2, (_origin # 2) + _ud]; //getPos [distance, direction] drops the origin's altitude, so restore it and apply up/down
 _target

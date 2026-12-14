@@ -13,6 +13,11 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- BCS - Adjustments, the Shift, Polar and QuickLay targets and the linear, open and special sheafs dropped the target to sea level, so rounds missed on high ground; the target keeps its altitude now (#40) by Andx
+- BCS - The linear and open sheafs were only centred on the target with three guns; they are now centred for any number of guns (#40) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
