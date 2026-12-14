@@ -4,7 +4,7 @@ class CfgWeapons {
         magazines[] = {"itc_land_s750_x4"};
         class EventHandlers {
             class itc_land_veh_weapons {
-                fired = QUOTE(call FUNC(fired););
+                fired = QUOTE(call EFUNC(veh_weapons,fired););
             };
         };
     };
