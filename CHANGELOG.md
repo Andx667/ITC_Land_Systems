@@ -13,6 +13,10 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- VLS - ADHOC LAUNCH and SAVE TO LIST without a valid grid sent a cruise missile to the corner of the map or saved that as a target; they now show a hint instead, and the grid field starts empty (#44) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added

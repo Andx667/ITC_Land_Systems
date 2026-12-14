@@ -46,7 +46,7 @@ if ((lbSize 4103) > 0) then {
     };
 };
 //populate edit fields
-private _targetGrid = _vehicle getVariable [QGVAR(adHocData_grid),"00000000"];
+private _targetGrid = _vehicle getVariable [QGVAR(adHocData_grid),""];
 ctrlSetText [4106, _targetGrid];
 
 private _targetElev = _vehicle getVariable [QGVAR(adHocData_elev),0];

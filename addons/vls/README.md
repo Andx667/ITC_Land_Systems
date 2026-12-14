@@ -30,7 +30,7 @@
 | `fnc_onLoad` |  | Handles the VLS targeting dialog's onLoad event: populates the saved-target list box, restores the last selected saved target and impact angle, and populates the ad-hoc grid/elevation/name edit fields from the current vehicle's stored variables. |
 | `fnc_onSelectAngle` |  | Handles the ad-hoc impact-angle list box's onLBSelChanged event: stores the selected index and its associated angle value on the current vehicle. |
 | `fnc_onSelectTarget` |  | Handles the saved-target list box's onLBSelChanged event: stores the selected index and its associated saved target data on the current vehicle. |
-| `fnc_readAdHocTarget` |  | Reads the ad-hoc target grid and elevation from the VLS dialog's edit boxes, remembers them on the vehicle and converts them to a world position. |
+| `fnc_readAdHocTarget` |  | Reads the ad-hoc target grid and elevation from the VLS dialog's edit boxes, remembers them on the vehicle and converts them to a world position. Tells the player if the grid is not valid. |
 | `fnc_removeTGT` |  | Removes the currently selected saved target from the VLS target list box and from the current vehicle's saved-target array. |
 | `fnc_saveTGT` |  | Reads the ad-hoc grid, elevation, impact-angle and name fields from the VLS targeting dialog, saves them to the current vehicle, and appends the resulting target as a new entry in the vehicle's saved-target list box and target array. |
 | `fnc_selectedLaunch` |  | Launches the current weapon at the currently selected saved target: reads the saved target's position and impact angle, stores them on the current vehicle, then fires. |

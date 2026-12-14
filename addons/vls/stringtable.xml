@@ -4,6 +4,9 @@
         <Key ID="STR_itc_land_vls_CommanderTablet_DisplayName">
             <English>Open VLS Interface</English>
         </Key>
+        <Key ID="STR_itc_land_vls_InvalidGrid">
+            <English>No target: enter a grid of 4 to 10 digits, an even number of them.</English>
+        </Key>
         <Key ID="STR_itc_land_vls_TargetLabel">
             <English>%1: GRID: %2 - ELEV: %3m - ANGLE: %4</English>
         </Key>
