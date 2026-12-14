@@ -9,9 +9,9 @@
  * side-specific suffix (_b/_o/_i) based on the gunner's side, spawns it
  * behind the projectile with matching velocity, disables its crew AI, then
  * adds a per-frame handler that keeps the decoy positioned relative
- * to the projectile each frame, removes it once the projectile drops below
- * 30m ASL while still descending and uninterceptable, and cleans up both
- * objects once the projectile or the decoy is no longer alive.
+ * to the projectile each frame, removes it and stops tracking once the
+ * projectile drops below 30m ATL while descending (too low to intercept), and
+ * cleans up both objects once the projectile or the decoy is no longer alive.
  *
  * Arguments:
  * 0: Vehicle/unit that fired the shot <OBJECT> (unused)
@@ -85,12 +85,14 @@
             deleteVehicle _target;
             [_this select 1] call CBA_fnc_removePerFrameHandler;
         };
-        if (!_canIntercept && alive _target && _descending) then {
+        // too low to intercept from here on: stop tracking, or the missing decoy would count as an
+        // interception once the ground drops away below the round
+        if (!_canIntercept && alive _target && _descending) exitWith {
             deleteVehicleCrew _target;
             deleteVehicle _target;
-        } else {
-            _target setPos (_projectile modelToWorld [1,-5,1]);
-            _target setVelocity (velocity _projectile);
+            [_this select 1] call CBA_fnc_removePerFrameHandler;
         };
+        _target setPos (_projectile modelToWorld [1,-5,1]);
+        _target setVelocity (velocity _projectile);
         }, 0, [_projectile, _target]] call CBA_fnc_addPerFrameHandler;
     }, _this, 1] call CBA_fnc_waitAndExecute;

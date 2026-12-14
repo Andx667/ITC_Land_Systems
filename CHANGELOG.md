@@ -13,6 +13,10 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- CIWS - Shells and bombs could vanish in flight without any CIWS firing, when they passed low over a ridge and the ground dropped away again (#43) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
