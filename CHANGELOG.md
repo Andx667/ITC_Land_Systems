@@ -13,6 +13,10 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+### Fixed
+
+- Packable - Two players packing the same UAV or laser designator at once got two items (#45) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
