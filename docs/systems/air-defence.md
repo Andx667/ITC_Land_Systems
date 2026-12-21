@@ -39,6 +39,7 @@ Surface-to-air missile launchers whose missiles have a proximity fuze: they deto
 In the cruise missile VLS, open **Open VLS Interface** (self interaction).
 
 - Enter a target with **NAME**, **GRID**, **ELEV** (elevation) and **ANGL** (impact angle), then **SAVE TO LIST**. The **TARGET LIST** shows every saved target.
+- The **GRID** has 4 to 10 digits (an even number); without a valid one nothing is launched or saved, and a hint says so.
 - **LAUNCH SELECTED** fires a missile at the target selected in the list. **REMOVE FROM LIST** deletes it.
 - **ADHOC LAUNCH** fires at the grid, elevation and angle entered in the fields without saving them.
 
