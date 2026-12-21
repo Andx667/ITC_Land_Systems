@@ -13,6 +13,8 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-21
+
 ### Fixed
 
 - BCS - Adjustments, the Shift, Polar and QuickLay targets and the linear, open and special sheafs dropped the target to sea level, so rounds missed on high ground; the target keeps its altitude now (#40) by Andx
