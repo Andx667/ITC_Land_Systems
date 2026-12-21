@@ -21,6 +21,7 @@ start a fresh empty [Unreleased] section above it. -->
 - Guidance - Laser and GPS guided 155/152 mm shells turned away from the target when it was on the other side of north from their heading (#42) by Andx
 - CIWS - Shells and bombs could vanish in flight without any CIWS firing, when they passed low over a ridge and the ground dropped away again (#43) by Andx
 - VLS - ADHOC LAUNCH and SAVE TO LIST without a valid grid sent a cruise missile to the corner of the map or saved that as a target; they now show a hint instead, and the grid field starts empty (#44) by Andx
+- Packable - Two players packing the same UAV or laser designator at once got two items (#45) by Andx
 
 ## [0.4.0] - 2026-11-19
 

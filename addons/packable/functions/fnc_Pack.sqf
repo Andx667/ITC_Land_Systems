@@ -4,9 +4,9 @@
  * Author: ITC Addons Team
  * Packs a deployed item (e.g. a deployed drone/system) back into its
  * carryable item form. Shows a 5 second progress bar with a gesture
- * animation, then deletes it and spawns a ground weapon holder at its
- * position containing one copy of its packed item classname
- * (itc_land_PacksTo).
+ * animation, then the machine that owns it replaces it with a ground weapon
+ * holder containing one copy of its packed item classname
+ * (itc_land_PacksTo, see FUNC(packed)). Stops if the item is gone or destroyed meanwhile.
  * Run on the client of the unit packing (it shows the ACE progress bar there).
  *
  * Arguments:
@@ -35,13 +35,11 @@ private _progtext = format [LLSTRING(Packing),_displayName];
     5,
     [_caller,_item,_packed],
     {
-        (_this select 0) params ["_caller","_item","_packed"];
-        // deleteVehicle and createVehicle are global, so this works whoever owns the item; read the position before deleting it
-        private _pos = getPosATL _item;
-        deleteVehicle _item;
-        private _holder = createVehicle ["GroundWeaponHolder", _pos, [], 0, "CAN_COLLIDE"];
-        _holder addItemCargoGlobal [_packed, 1];
+        (_this select 0) params ["", "_item", "_packed"];
+        // the owner packs it, so two players packing the same item at once get one item, not two
+        [QGVAR(packed), [_item, _packed], _item] call CBA_fnc_targetEvent;
     },
     {},
-    _progtext
+    _progtext,
+    {alive ((_this select 0) select 1)}
 ] call ace_common_fnc_progressBar;
