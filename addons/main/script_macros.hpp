@@ -16,3 +16,6 @@
     // LINKFUNC / PREP_RECOMPILE_START / PREP_RECOMPILE_END already match ACE3's script_debug.hpp for this branch - not redefined here.
     #define PREP(fncName) [QPATHTOF(functions\DOUBLES(fnc,fncName).sqf), QFUNC(fncName)] call CBA_fnc_compileFunction
 #endif
+
+// a map grid of 4 to 10 digits (an empty grid is the map origin to ACE)
+#define GRID_REGEX "^([0-9][0-9]){2,5}$"

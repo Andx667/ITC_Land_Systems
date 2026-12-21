@@ -21,6 +21,7 @@
 private _vehicle = [] call EFUNC(common,getCurVehicle);
 
 ([_vehicle] call FUNC(readAdHocTarget)) params ["_targetGrid", "_targetElev", "_targetPos"];
+if (_targetPos isEqualTo []) exitWith {};
 
 private _targetAngl = _vehicle getVariable [QGVAR(adHocData_angl),[1,"45"]];
 private _targetAnglNum = parseNumber (_targetAngl # 1);
