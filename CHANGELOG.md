@@ -18,6 +18,7 @@ start a fresh empty [Unreleased] section above it. -->
 - BCS - Adjustments, the Shift, Polar and QuickLay targets and the linear, open and special sheafs dropped the target to sea level, so rounds missed on high ground; the target keeps its altitude now (#40) by Andx
 - BCS - The linear and open sheafs were only centred on the target with three guns; they are now centred for any number of guns (#40) by Andx
 - Rhea 2 - The S750's proximity fuze never worked, its missiles had to hit the aircraft; they now detonate near it like the Defender 2's (#41) by Andx
+- Guidance - Laser and GPS guided 155/152 mm shells turned away from the target when it was on the other side of north from their heading (#42) by Andx
 
 ## [0.4.0] - 2026-11-19
 
