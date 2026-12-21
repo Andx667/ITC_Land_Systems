@@ -4,7 +4,7 @@
 
 ## Dependencies
 
-- ITC: `itc_land_common`
+- ITC: `itc_land_common`, `itc_land_veh_weapons`
 
 ## Files
 
@@ -12,9 +12,3 @@
 - `CfgMagazines.hpp`
 - `CfgVehicles.hpp`
 - `CfgWeapons.hpp`
-
-## Functions
-
-| Function | Public | What it does |
-| --- | --- | --- |
-| `fnc_fired` |  | Fired EH for RHEA vehicles. |
