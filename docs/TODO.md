@@ -277,8 +277,6 @@ S49 (`countType`) is disabled because it misfires on class-name strings.
 - [ ] Zeus Enhanced / ACE Zeus modules, editor categories and subcategories.
 - [ ] ACE Arsenal / cargo sizes for packable items.
 - [ ] Use newer commands where it helps (`getOrDefault`, ...).
-- [ ] Real Steam Workshop ID in README badges and `mod.cpp` (currently `id=0`);
-      version is 0.1.0.
 - [ ] Datalink as a public API for other mods. It already works from outside (`connect`,
       `registerEvent`, `transmit` with free header/type strings, IDs public as
       `itc_land_datalink_id`, ID format in config), but nothing says it is supported. To do:

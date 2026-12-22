@@ -8,6 +8,9 @@
     <a href="https://github.com/Andx667/ITC_Land_Systems/issues">
         <img src="https://img.shields.io/github/issues-raw/Andx667/ITC_Land_Systems.svg?style=flat-square&label=Issues" alt="ITC Land Systems Redux Issues">
     </a>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3824703041">
+        <img src="https://img.shields.io/steam/subscriptions/3824703041?style=flat-square&label=Steam%20Workshop" alt="ITC Land Systems Redux Steam Workshop">
+    </a>
     <a href="https://github.com/Andx667/ITC_Land_Systems/blob/master/LICENSE">
         <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="ITC Land Systems Redux License">
     </a>
@@ -27,7 +30,7 @@ Discord: <https://discord.gg/ag4v6kxYAa>
 > [!NOTE]
 > ITC Land Systems Redux is in __beta__. Expect bugs and unfinished content, and please report them on the issue tracker.
 >
-> The beta is on the Steam Workshop. What still needs testing in game is listed in [docs/TODO.md](./docs/TODO.md#in-game-verification).
+> The beta is on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824703041). What still needs testing in game is listed in [docs/TODO.md](./docs/TODO.md#in-game-verification).
 
 ## Features
 
