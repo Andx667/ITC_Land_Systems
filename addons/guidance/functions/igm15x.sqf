@@ -62,7 +62,9 @@ if (isNil{_targetPos}) exitWith {};
     private _diff = abs(_pitch - (_angleTo * -1));
 
     if (_diff < 20) then {
-        if ((_projectile getDir _targetCoordinates) > getDir _projectile) then {
+        // signed angle to the target, -180..180, so the shell takes the short way across north
+        private _angleTurn = ((_projectile getDir _targetCoordinates) - getDir _projectile + 540) % 360 - 180;
+        if (_angleTurn > 0) then {
             _projectile setDir (getDir _projectile + 0.5);
         } else {
             _projectile setDir (getDir _projectile - 0.5);

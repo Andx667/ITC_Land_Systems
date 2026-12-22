@@ -21,7 +21,7 @@ In the ITC optics of a UAV, the GLTD, the Strider or the Nyx, **Send target to F
 Small UAVs and the remote laser designator are carried as an item and set up where you need them, through the ACE interaction menu:
 
 - **Unpack**: self interaction → **Equipment** → **Unpack** → the item. After a 5 second progress bar the UAV or designator stands next to you, ready to connect with a UAV terminal.
-- **Repack**: interaction on the deployed UAV or designator (within 3 m) → **Repack UAV** / **Repack GLTD**. You get the item back.
+- **Repack**: interaction on the deployed UAV or designator (within 3 m) → **Repack UAV** / **Repack GLTD**. The item is put on the ground. It does not remember damage or fuel: an unpacked UAV or designator is always undamaged and fully fuelled.
 
 | Packed item | Unpacks to |
 | --- | --- |

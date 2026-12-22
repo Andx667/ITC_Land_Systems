@@ -13,6 +13,18 @@ start a fresh empty [Unreleased] section above it. -->
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-21
+
+### Fixed
+
+- BCS - Adjustments, the Shift, Polar and QuickLay targets and the linear, open and special sheafs dropped the target to sea level, so rounds missed on high ground; the target keeps its altitude now (#40) by Andx
+- BCS - The linear and open sheafs were only centred on the target with three guns; they are now centred for any number of guns (#40) by Andx
+- Rhea 2 - The S750's proximity fuze never worked, its missiles had to hit the aircraft; they now detonate near it like the Defender 2's (#41) by Andx
+- Guidance - Laser and GPS guided 155/152 mm shells turned away from the target when it was on the other side of north from their heading (#42) by Andx
+- CIWS - Shells and bombs could vanish in flight without any CIWS firing, when they passed low over a ridge and the ground dropped away again (#43) by Andx
+- VLS - ADHOC LAUNCH and SAVE TO LIST without a valid grid sent a cruise missile to the corner of the map or saved that as a target; they now show a hint instead, and the grid field starts empty (#44) by Andx
+- Packable - Two players packing the same UAV or laser designator at once got two items (#45) by Andx
+
 ## [0.4.0] - 2026-11-19
 
 ### Added
