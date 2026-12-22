@@ -8,6 +8,9 @@
     <a href="https://github.com/Andx667/ITC_Land_Systems/issues">
         <img src="https://img.shields.io/github/issues-raw/Andx667/ITC_Land_Systems.svg?style=flat-square&label=Issues" alt="ITC Land Systems Redux Issues">
     </a>
+    <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3824703041">
+        <img src="https://img.shields.io/steam/subscriptions/3824703041?style=flat-square&label=Steam%20Workshop" alt="ITC Land Systems Redux Steam Workshop">
+    </a>
     <a href="https://github.com/Andx667/ITC_Land_Systems/blob/master/LICENSE">
         <img src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" alt="ITC Land Systems Redux License">
     </a>
@@ -18,7 +21,7 @@
 
 __Requires__ [CBA_A3](https://github.com/CBATeam/CBA_A3) and [ACE3](https://github.com/acemod/ACE3).
 
-__ITC Land Systems Redux__ (ITC) adds and improves Arma 3's land-based artillery: observers and UAVs, fire control, howitzers, rocket and naval artillery, and the counter-artillery systems against incoming fire (counter-battery radar, CIWS, SAM sites). Active protection comes along as an extra.
+__ITC Land Systems Redux__ (ITC) adds and improves Arma 3's land-based artillery: observers and UAVs, fire control, howitzers, rocket and naval artillery, and the counter-artillery systems against incoming fire (counter-battery radar, CIWS, SAM sites).
 
 The project is entirely __open-source__ and any contributions are welcome.
 
@@ -27,7 +30,7 @@ Discord: <https://discord.gg/ag4v6kxYAa>
 > [!NOTE]
 > ITC Land Systems Redux is in __beta__. Expect bugs and unfinished content, and please report them on the issue tracker.
 >
-> The project is in pre-release. The current build is being tested in game, see [issue #3](https://github.com/Andx667/ITC_Land_Systems/issues/3). A Steam Workshop release follows once that is done.
+> The beta is on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3824703041). What still needs testing in game is listed in [docs/TODO.md](./docs/TODO.md#in-game-verification).
 
 ## Features
 
@@ -76,9 +79,8 @@ Planned, with parts already in the code but not yet usable in game:
 - 105 mm and 122 mm howitzers as a framework for other mods: weapons, ammunition, ballistic tables and fire control support ready to mount on their own vehicles. ITC Land Systems Redux itself adds no vehicle for them.
 - SADL (situational awareness) tablet app
 - Dual-mode GPS/laser guided artillery rounds
-- Datalink to share radar and fire-mission data between systems
 
-Also planned: Zeus and Zeus Enhanced modules, translations, a documentation site for players and mission makers, and the Steam Workshop release. The full list is in [docs/TODO.md](./docs/TODO.md).
+Also planned: Zeus and Zeus Enhanced modules and translations. The full list is in [docs/TODO.md](./docs/TODO.md).
 
 ## Credits
 
