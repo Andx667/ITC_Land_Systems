@@ -47,7 +47,7 @@ switch (_action) do {
         [{
             params ["_vehicle", "_weapon"];
             (weaponState [_vehicle, [0], _weapon]) params ["", "", "", "_magazine", "", "_roundPhase", "_magazinePhase"];
-            _magazine != "" && {_roundPhase == 0} && {_magazinePhase == 0}
+            _magazine != "" && _roundPhase == 0 && _magazinePhase == 0
         }, {
             params ["_vehicle", "_weapon"];
             (gunner _vehicle) forceWeaponFire [_weapon, (getArray (configFile >> "CfgWeapons" >> _weapon >> "modes")) param [0, "this"]];

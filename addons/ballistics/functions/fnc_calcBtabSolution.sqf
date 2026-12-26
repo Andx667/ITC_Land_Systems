@@ -46,7 +46,7 @@ private _bestCos = 0;
     };
 } forEach _table;
 
-if (_distance < 1 || {_velocity <= 0}) exitWith {[]};
+if (_distance < 1 || _velocity <= 0) exitWith {[]};
 
 private _v2 = _velocity ^ 2;
 private _root = _v2 ^ 2 - BTAB_GRAVITY * (BTAB_GRAVITY * _distance ^ 2 + 2 * _heightDelta * _v2);
@@ -60,7 +60,7 @@ private _tanElevation = if (_elevMin >= 45) then {
     (BTAB_GRAVITY * _distance ^ 2 + 2 * _heightDelta * _v2) / (_distance * (_v2 + _root))
 };
 private _elevation = atan _tanElevation;
-if (_elevation < _elevMin || {_elevation > _elevMax}) exitWith {[]};
+if (_elevation < _elevMin || _elevation > _elevMax) exitWith {[]};
 
 private _vx = _velocity * cos _elevation;
 private _vy = _velocity * sin _elevation;

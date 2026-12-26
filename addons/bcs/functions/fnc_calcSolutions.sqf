@@ -30,7 +30,7 @@ params ["_guns", ["_shellType", ""], "_targetPos", "_engagement", ["_batteryType
 _engagement params ["_sheafType", "_sheafQuick", "_sheafDir", "_sheafSize","_shellTypeIndex",["_magazine", ""]];
 // a mission saved without a valid target or ammunition (before the pages checked them) gets no solutions
 if !(_targetPos isEqualTypeArray [0, 0, 0]) exitWith {[[], []]};
-if (_shellType isEqualTo "" || {_magazine isEqualTo ""}) exitWith {[[], []]};
+if (_shellType isEqualTo "" || _magazine isEqualTo "") exitWith {[[], []]};
 
 // the round's aim height (illumination) and fuze setting come with each solution (ballistics_fnc_calcShellTypeSolutions)
 private _batteryPos = [_guns] call FUNC(getBatteryPosition);

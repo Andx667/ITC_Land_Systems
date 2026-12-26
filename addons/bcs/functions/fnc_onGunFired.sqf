@@ -31,7 +31,7 @@ if (_mission == "" || {_gun getVariable [QGVAR(shotReported), -2] isEqualTo _rec
 _gun setVariable [QGVAR(shotReported), _received];
 
 private _id = _gun getVariable [QEGVAR(datalink,id), ""];
-if (_id == "" || {_origin == ""}) exitWith {};
+if (_id == "" || _origin == "") exitWith {};
 
 private _timeOfFlight = ([_gun] call EFUNC(common,getFireSolution)) param [4, 0];
 [_origin, _id, "fdc", "shot", [_mission, _timeOfFlight]] call EFUNC(datalink,transmit);
