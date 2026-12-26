@@ -29,7 +29,7 @@ _vehicle setVariable [QEGVAR(bcs,fireData), nil, true];
 
 private _solutions = [];
 // ACE reads an empty grid as the map origin
-if (_grid regexMatch GRID_REGEX && {_round != ""}) then {
+if (_grid regexMatch GRID_REGEX && _round != "") then {
     _vehicle setVariable [QGVAR(fcs_tgtelev), _elevation, true];
     private _targetPos = [_grid, false] call ace_common_fnc_getMapPosFromGrid;
     private _gunPos = getPosASL _vehicle;

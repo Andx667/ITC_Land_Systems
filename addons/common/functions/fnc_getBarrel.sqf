@@ -25,7 +25,7 @@ params [["_vehicle", objNull, [objNull]]];
 private _turretConfig = [_vehicle, [0]] call BIS_fnc_turretConfig;
 private _muzzleName = getText (_turretConfig >> "gunBeg");
 private _breechName = getText (_turretConfig >> "gunEnd");
-if (_muzzleName == "" || {_breechName == ""}) exitWith {[]};
+if (_muzzleName == "" || _breechName == "") exitWith {[]};
 
 private _muzzle = _vehicle selectionPosition [_muzzleName, "Memory"];
 private _breech = _vehicle selectionPosition [_breechName, "Memory"];

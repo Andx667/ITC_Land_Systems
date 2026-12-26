@@ -59,7 +59,7 @@ switch (_action) do {
         [_vehicle, _magazine, ["fuze", "index"] call EFUNC(tablet,webFormValue)] call EFUNC(common,setFuzeSelection);
     };
     case "ahApply": {
-        if (!(_status in [0, 1]) || {_magazine == ""}) exitWith {};
+        if (!(_status in [0, 1]) || _magazine == "") exitWith {};
         // the fuze shown, also when it was never changed
         [_vehicle, _magazine, ["fuze", "index"] call EFUNC(tablet,webFormValue)] call EFUNC(common,setFuzeSelection);
         private _settings = [

@@ -42,4 +42,4 @@ private _intersectPos = (getPosASL _projectile) vectorAdd _velocityDirDist;
 //private _intersectPos = _projectile modelToWorldWorld [0,_pullDist,-50];
 
 private _intersects = lineIntersectsSurfaces [getPosASL _projectile, _intersectPos, _projectile];
-(count _intersects > 0)
+_intersects isNotEqualTo []

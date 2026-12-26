@@ -44,7 +44,7 @@ createHashMapFromArray [
     ["fuze", getArray (([_magazine] call FUNC(getFuzeConfig)) >> "modes") find _fuzeMode],
     ["charge", ((parseNumber (_line param [0, "1"])) min _maxCharge) max 1],
     ["count", _count],
-    ["time", ["", [_fuzeSetting, 1, 1] call CBA_fnc_formatNumber] select (_fuzeMode == "time" && {_fuzeSetting >= 0})],
+    ["time", ["", [_fuzeSetting, 1, 1] call CBA_fnc_formatNumber] select (_fuzeMode == "time" && _fuzeSetting >= 0)],
     ["grid", if (_gps) then {([_targetPos] call ace_common_fnc_getMapGridFromPos) joinString ""} else {""}],
     ["alt", if (_gps) then {str round (_targetPos # 2)} else {""}]
 ]

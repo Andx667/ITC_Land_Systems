@@ -41,7 +41,7 @@ if (_fuzeMode == "delay") exitWith {
     private _currentVelocity = velocity _projectile;
     private _speed = vectorMagnitude _currentVelocity;
     private _hits = lineIntersectsSurfaces [_start, _start vectorAdd (_currentVelocity vectorMultiply ((2 * diag_deltaTime) max 0.05)), _projectile, objNull, true, 1, "GEOM", "FIRE"];
-    if (_hits isEqualTo [] || {_speed < 1}) exitWith {};
+    if (_hits isEqualTo [] || _speed < 1) exitWith {};
 
     [_pfhId] call CBA_fnc_removePerFrameHandler;
     (_hits # 0) params ["_impact", "", "_hitObject"];

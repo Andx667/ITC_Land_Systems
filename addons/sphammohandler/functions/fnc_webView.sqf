@@ -86,8 +86,8 @@ private _button = {
 private _settings = _vehicle getVariable [QGVAR(sphloadersettings), []];
 (_settings param [0, []]) params ["", ["_appliedMagazine", ""], ["_appliedCharge", -1], ["_appliedCount", 0]];
 private _isApplied = _settings isNotEqualTo []
-    && {_appliedMagazine == _magazine}
-    && {_appliedCharge == _charge}
+    && _appliedMagazine == _magazine
+    && _appliedCharge == _charge
     && {((_settings param [1, []]) param [1, ""]) == (_modes param [_form get "fuze", ""])}
     && {_mortar || {_appliedCount == parseNumber format ["%1", _form get "count"]}};
 

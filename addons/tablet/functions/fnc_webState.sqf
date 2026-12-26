@@ -32,7 +32,7 @@ private _finish = {
     if !("status" in _view) then {
         private _id = ACE_player getVariable [QEGVAR(datalink,id), ""];
         _view set ["status", [
-            [getText (configOf _vehicle >> "displayName"), format [LLSTRING(WebStatusId), _id]] select (_id != "" && {_vehicle == ACE_player}),
+            [getText (configOf _vehicle >> "displayName"), format [LLSTRING(WebStatusId), _id]] select (_id != "" && _vehicle == ACE_player),
             [dayTime, "HH:MM"] call BIS_fnc_timeToString
         ]];
     };

@@ -402,8 +402,7 @@ switch (_page) do {
     case "adjustMission": {
         private _ident = (_missions # GVAR(bcs_mission_index)) # 0;
         // the observer-target direction stays for the whole mission: the last one is filled in
-        private _lastOt = (missionNamespace getVariable [QGVAR(bcs_lastOT), createHashMap]) getOrDefault [_ident, "0"];
-        ["bcs/adjustMission/" + _ident, {createHashMapFromArray [["ot", _lastOt], ["ad", "0"], ["lr", "0"], ["ud", "0"]]}] call FUNC(webForm);
+        ["bcs/adjustMission/" + _ident, {createHashMapFromArray [["ot", (missionNamespace getVariable [QGVAR(bcs_lastOT), createHashMap]) getOrDefault [_ident, "0"]], ["ad", "0"], ["lr", "0"], ["ud", "0"]]}] call FUNC(webForm);
         private _apply = [LLSTRING(WebApplyCorrection), "bcsAdjSave", ["ot", "ad", "lr", "ud"], "", nil, false, "primary"] call FUNC(webButton);
         _view set ["title", format ["%1 - %2", LLSTRING(Bcs_AdjustMission), _ident]];
         _view set ["blocks", [

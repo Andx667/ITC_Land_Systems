@@ -168,7 +168,7 @@ private _rows = [];
     if ((_row # 0) in _layKeys) then {_row pushBack "big"};
     // the solution count is the stepper's
     if ((_row # 0) != _solutionKey) then {_rows pushBack _row};
-} forEach (([_vehicle, !_missile] call FUNC(fcsSolutionText)) splitString "<>" select {_x != "br/" && {_x != ""}});
+} forEach (([_vehicle, !_missile] call FUNC(fcsSolutionText)) splitString "<>" select {_x != "br/" && _x != ""});
 _blocks pushBack (["section", [["text", LLSTRING(WebSolution)], ["tip", LLSTRING(fcs_results_Tooltip)]]] call FUNC(webBlock));
 if (_solutions isNotEqualTo []) then {
     _blocks pushBack (["stepper", [
